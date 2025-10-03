@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Undangan Pernikahan Reza & Nabila</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg: #FAF6F1;
+    --card: #FFF7EE;
+    --accent: #8B5E3C;
+    --gold: #D4A244;
+    --muted: #6B5A4B;
+    --maxw: 980px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family: "Poppins", system-ui;
+    background: var(--bg);
+    color: var(--muted);
+  }
+
+  /* Opening screen */
+  #opening {
+    position:fixed; inset:0;
+    background:linear-gradient(#87CEFA, #E0F6FF);
+    display:flex; align-items:center; justify-content:center;
+    flex-direction:column; z-index:9999;
+    text-align:center; color:#fff;
+    transition:opacity 1s ease;
+  }
+  .opening-content h2 {
+    font-family:"Playfair Display",serif;
+    font-size:28px; margin:0;
+  }
+  .opening-content p {
+    font-size:18px; margin:6px 0 18px 0;
+  }
+  #openBtn {
+    background:#fff; color:#333;
+    padding:10px 20px; border:none; border-radius:8px;
+    font-weight:600; cursor:pointer;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  }
+  .sky {position:absolute; top:0; left:0; width:100%; height:100%; overflow:hidden;}
+  .cloud {position:absolute; background:#fff; border-radius:50%; opacity:0.8;}
+  .c1 {width:120px; height:60px; top:20%; left:-150px; animation:cloudmove 40s linear infinite;}
+  .c2 {width:160px; height:80px; top:50%; left:-200px; animation:cloudmove 60s linear infinite;}
+  .c3 {width:100px; height:50px; top:70%; left:-120px; animation:cloudmove 50s linear infinite;}
+  @keyframes cloudmove { from{left:-200px;} to{left:110%;} }
+
+  /* Hero with Joglo wallpaper */
+  .hero {
+    position:relative;
+    max-width:var(--maxw);
+    margin:32px auto;
+    padding:28px;
+    border-radius:16px;
+    overflow:hidden;
+    color:#fff;
+    background:url('https://upload.wikimedia.org/wikipedia/commons/6/62/Joglo_house_in_Indonesia.jpg') center/cover no-repeat;
+  }
+  .hero::before {
+    content:"";
+    position:absolute; inset:0;
+    background:rgba(0,0,0,0.5);
+  }
+  .hero-content {position:relative; z-index:2;}
+  .hero h1{
+    font-family:"Playfair Display",serif;
+    font-size:32px; margin-bottom:10px;
+  }
+  .hero p{font-size:16px; margin:4px 0}
+
+  /* Cards */
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px}
+  @media(max-width:720px){.grid{grid-template-columns:1fr}}
+  .card{
+    background:var(--card);
+    border-radius:12px;
+    padding:16px;
+    box-shadow:0 4px 18px rgba(107,90,75,0.05);
+  }
+  .card h3{margin-bottom:8px; font-family:"Playfair Display"; color:var(--accent)}
+  .small{font-size:13px; color:#7a6b5d}
+
+  /* RSVP */
+  form input, form select, form textarea{
+    width:100%; margin-bottom:10px; padding:10px; border-radius:6px; border:1px solid #ccc;
+  }
+  button.btn{
+    background:linear-gradient(90deg,var(--accent),#6a4a33);
+    color:#fff; border:0; padding:10px 14px; border-radius:8px; cursor:pointer;
+  }
+
+  footer{text-align:center; margin:28px; font-size:13px; color:#7e6f61}
+</style>
+</head>
+<body>
+
+<!-- Opening -->
+<div id="opening">
+  <div class="sky">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="opening-content">
+    <h2>Undangan Pernikahan</h2>
+    <p>Reza &amp; Nabila</p>
+    <button id="openBtn">Buka Undangan</button>
+  </div>
+</div>
+
+<main style="padding:18px; display:none;" id="mainContent">
+  <!-- Musik YouTube (autoplay & loop) -->
+  <div style="display:none;">
+    <iframe width="0" height="0" 
+      src="https://www.youtube.com/embed/5Vnq4-qnZ4s?autoplay=1&loop=1&playlist=5Vnq4-qnZ4s" 
+      frameborder="0" allow="autoplay"></iframe>
+  </div>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Reza Mahardika &amp; Nabila Firmahandari</h1>
+      <p>Dengan memohon rahmat Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri pernikahan kami.</p>
+      <p><b>Akad:</b> Rabu, 21 Januari 2026 • 09.00 WIB • Pekuncen, Tersono, Batang</p>
+      <p><b>Resepsi:</b> Rabu, 21 Januari 2026 • 11.00 - 15.00 WIB • Pekuncen, Tersono, Batang</p>
+    </div>
+  </section>
+
+  <section style="max-width:var(--maxw); margin:20px auto;">
+    <div class="grid">
+      <div class="card">
+        <h3>Susunan Acara</h3>
+        <ol class="small">
+          <li>Sambutan</li>
+          <li>Akad Nikah</li>
+          <li>Sungkeman</li>
+          <li>Resepsi &amp; Tepung Tawar</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Lokasi</h3>
+        <p class="small">Klik peta untuk petunjuk:</p>
+        <iframe src="https://www.google.com/maps?q=Pekuncen+Tersono+Batang+Jawa+Tengah&output=embed" 
+                width="100%" height="200" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy"></iframe>
+      </div>
+      <div class="card">
+        <h3>Galeri</h3>
+        <img src="https://images.unsplash.com/photo-1520975914410-3b9d0e3b78d7?w=400" style="width:48%; border-radius:8px;">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400" style="width:48%; border-radius:8px;">
+      </div>
+      <div class="card">
+        <h3>RSVP</h3>
+        <form id="rsvpForm">
+          <input type="text" placeholder="Nama" required>
+          <select required>
+            <option value="">Kehadiran</option>
+            <option>Hadir</option>
+            <option>Tidak Hadir</option>
+          </select>
+          <input type="number" placeholder="Jumlah Tamu" min="1">
+          <textarea placeholder="Pesan / Doa"></textarea>
+          <button class="btn" type="submit">Kirim</button>
+          <p id="rsvpResult" class="small"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Terima kasih atas doa & kehadiran Anda.<br>
+    Mugi rahayu tansah kinarya.
+  </footer>
+</main>
+
+<script>
+  const openBtn = document.getElementById('openBtn');
+  const opening = document.getElementById('opening');
+  const mainContent = document.getElementById('mainContent');
+  openBtn.addEventListener('click', ()=>{
+    opening.style.opacity = '0';
+    setTimeout(()=>{ opening.style.display='none'; mainContent.style.display='block'; }, 1000);
+  });
+
+  const form = document.getElementById('rsvpForm');
+  const res = document.getElementById('rsvpResult');
+  form.addEventListener('submit', e=>{
+    e.preventDefault();
+    res.textContent = "RSVP berhasil terkirim. Terima kasih!";
+    form.reset();
+  });
+</script>
+</body>
+</html>
